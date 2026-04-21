@@ -30,7 +30,7 @@ body {
 
 .box {
     width: 100%;
-    height: 21%;
+    height: auto;
     background-color: white;
     z-index: -1;
     position: absolute;
@@ -45,9 +45,9 @@ a {
 }
 
 img {
-    width: 23%;
+    width: 20%;
     margin-top: 5px;
-    padding-top: -15px;
+    padding-top: -10px;
     padding-left: 35px;
     
 }
@@ -603,7 +603,6 @@ width: 40%;
 
   .trio {
     top: 15%;
-    right: 0%;
     display: flex;
     position: relative;
     
@@ -920,9 +919,9 @@ width: 40%;
   }
 
   img {
-    width: 35%;
+    width: 30%;
     padding-left: 20px;
-    margin-top: 30px;
+    margin-top: 10px;
 }
 
 .Menu {
@@ -953,9 +952,10 @@ width: 40%;
 }
 /* botão ☰ à direita */
 .botao-mobile {
+    position: absolute;
     margin-left: 0%; /* joga para direita */
     right: 90%;
-    transform: translateY(-260%);
+    top: -270px;
 
     color: rgb(44, 189, 189);
 
@@ -969,7 +969,7 @@ width: 40%;
 #menu {
     position: fixed;
 
-    top: -220%; /* abaixo da navbar */
+    top: -80px; /* abaixo da navbar */
     right: 0;
 
     width: 200px;
