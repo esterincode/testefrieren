@@ -1024,13 +1024,15 @@ width: 40%;
     font-size: 15px; /* diminui o título */
     margin: 0;
     margin-left: 10%;
+    width: auto;
 }
 
 .topo p {
-    font-size: 13.5px; /* diminui o parágrafo */
+    font-size: 11px; /* diminui o parágrafo */
     line-height: 1.5; /* melhora leitura */
     margin: 0;
     margin-left: 10%;
+    width: auto;
 }
 
 /* imagem ao lado */
