@@ -24,3 +24,4 @@ Você pode visualizar e testar a aplicação de duas formas:
 Acesse o projeto publicado diretamente pelo navegador através do link:
 👉 [https://site-frierenn.netlify.app](https://site-frierenn.netlify.app)
 
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/0293c2b6-9662-4466-b43a-75cdc3296712" />
